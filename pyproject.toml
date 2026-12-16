@@ -1,0 +1,36 @@
+[project]
+name = "peace"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "micropython-rp2-rpi-pico2-w-stubs>=1.29.0.post1",
+    "micropython-stdlib-stubs>=1.29.0.post2",
+]
+
+[dependency-groups]
+dev = [
+    "commitizen>=4.20.1",
+    "mpy-cross>=1.29.0.post2",
+    "prek>=0.6.1",
+    "ruff>=0.17.7",
+]
+
+[tool.ruff]
+target-version = "py314"
+
+
+[tool.ruff.lint]
+# Basics only: pyupgrade (UP) and similar rules suggest syntax MicroPython may not support.
+select = ["E", "F", "W", "I", "B"]
+# MicroPython's zip() has no strict= argument.
+ignore = ["B905"]
+
+[tool.ruff.lint.isort]
+# secrets.py is this project's config file, not CPython's stdlib module.
+known-first-party = ["secrets"]
+
+[tool.commitizen]
+name = "cz_conventional_commits"
+

@@ -1,0 +1,5 @@
+secrets.py
+.claude/
+.ruff_cache/
+.idea/
+.venv/
