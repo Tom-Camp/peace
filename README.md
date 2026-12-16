@@ -1,4 +1,4 @@
-# Christmas Peace Sign
+# ☮ Seasonal Peace Sign 🕊 
 
 A Micropython project for creating a peace sign out of addressable, outdoor, color Fairy Lights.
 
@@ -35,7 +35,7 @@ light strip.
 | circumference  | 119 | 302.26 | 60    |
 |        | 176 | 447.04  | 88    |
 
-### Peach sign
+### ☮ Peach sign
 
 |        | in  | cm     | pixels |
 |----------------|-----|--------|-------|
@@ -47,7 +47,7 @@ light strip.
 
 * The legs are only 8 pixels because they skip the center line.
 
-## Author
+## 📝 Author
 
 - [Tom Camp](https://github.com/Tom-Camp)
 
