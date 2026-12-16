@@ -15,7 +15,7 @@ peace sign:
 * LLEG: the left, angled leg of the inner peace sign
 * RLEG: the right, angled leg of the inner peace sign.
 
-## Materials
+## 🔩 Materials
 
 The peace sign is constructed from a hula hoop, a 12V strand of WS2811 LEDS and controlled by a 
 Raspberry Pi Pico. For simplicity, the Pico is only wired to the data and ground lines of the 
